@@ -1,0 +1,4 @@
+// create database connection using drizzle-orm
+import {drizzle, type NodePgDatabase, } from 'drizzle-orm/node-postgres'
+
+export const db: NodePgDatabase = drizzle(process.env.DATABASE_URL!)
